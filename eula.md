@@ -1,6 +1,6 @@
 # End User License Agreement (EULA) for ImmaShap
 
-**Last Updated: May 27, 2026**
+**Last Updated: 20 August 2026**
 **Effective Date: May 27, 2026**
 
 This End User License Agreement ("Agreement") is a legal agreement between you ("User") and **Axiom Array** ("Licensor") for the use of the **ImmaShap** mobile application ("Application"). By installing or using the Application, you agree to be bound by this Agreement. If you do not agree, do not install or use the Application.
@@ -40,12 +40,19 @@ The Application integrates with the following third-party services, each governe
 * **Google Firebase** (Authentication, Firestore, Cloud Messaging) — [Google Terms of Service](https://policies.google.com/terms)
 * **Google AdMob** (Advertising) — [Google Advertising Policies](https://support.google.com/admob/answer/2753860)
 * **Google Play** (Distribution) — [Google Play Terms of Service](https://play.google.com/intl/en_us/about/play-terms/)
+* **Google Play Billing** (Subscription Payments and Purchases) — governed by the same [Google Play Terms of Service](https://play.google.com/intl/en_us/about/play-terms/) referenced above. Axiom Array never receives, processes, or stores your payment card or bank details; all billing is handled directly by Google Play.
 
 Axiom Array is not responsible for the terms, policies, or practices of these third-party services.
 
 ---
 
-## 5. No Warranty
+## 5. Audio Attribution
+
+One or more notification sounds used in the Application are sourced from [notificationsounds.com](https://notificationsounds.com) and licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Full licence terms: [notificationsounds.com/license](https://notificationsounds.com/license).
+
+---
+
+## 6. No Warranty
 
 **The Application is provided "as is" and "as available" without warranty of any kind, either express or implied, including but not limited to:**
 
@@ -58,17 +65,17 @@ Axiom Array is not responsible for the terms, policies, or practices of these th
 
 ---
 
-## 6. Limitation of Liability
+## 7. Limitation of Liability
 
 To the maximum extent permitted by applicable law:
 
 * Axiom Array shall not be liable for any direct, indirect, incidental, special, consequential, or punitive damages arising from your use of or inability to use the Application.
 * This includes, without limitation, any failure to deliver an emergency alert, any personal injury or death arising from reliance on the Application, or any loss of data.
-* Axiom Array's total liability for any claim under this Agreement shall not exceed the amount paid by you for the Application in the twelve months preceding the claim. As ImmaShap is currently free of charge, this amount is zero (R0.00).
+* Axiom Array's total liability for any claim under this Agreement shall not exceed the total amount paid by you to Axiom Array (including any active paid subscription) in the twelve months preceding the claim. For users on the free tier who have not made any payment, this amount is zero (R0.00).
 
 ---
 
-## 7. Indemnification
+## 8. Indemnification
 
 You agree to indemnify, defend, and hold harmless Axiom Array and its officers, directors, employees, and agents from and against any claims, damages, losses, costs, and expenses (including reasonable legal fees) arising from:
 
@@ -79,7 +86,7 @@ You agree to indemnify, defend, and hold harmless Axiom Array and its officers, 
 
 ---
 
-## 8. Updates and Modifications
+## 9. Updates and Modifications
 
 Axiom Array may, at its sole discretion:
 
@@ -91,29 +98,29 @@ Updated versions of the Application may be subject to updated licence terms. Con
 
 ---
 
-## 9. Termination
+## 10. Termination
 
 This licence is effective until terminated. It will terminate automatically if you fail to comply with any term of this Agreement. Upon termination:
 
 * You must cease all use of the Application and delete all copies from your devices.
 * Axiom Array may delete your account data from its servers within 30 days of termination.
-* Sections 3, 5, 6, 7, and 10 of this Agreement shall survive termination.
+* Sections 3, 6, 7, 8, and 11 of this Agreement shall survive termination.
 
 ---
 
-## 10. Governing Law and Dispute Resolution
+## 11. Governing Law and Dispute Resolution
 
 This Agreement shall be governed by the laws of the **Republic of South Africa**. Any dispute arising out of or in connection with this Agreement shall be subject to the exclusive jurisdiction of the South African courts. If you have a complaint or dispute, please contact us first at **ImmaShap@AxiomArray.co.za** and we will attempt to resolve it informally before any legal proceedings are initiated.
 
 ---
 
-## 11. Entire Agreement
+## 12. Entire Agreement
 
 This Agreement, together with the Privacy Policy and Terms of Service, constitutes the entire agreement between you and Axiom Array regarding the Application and supersedes all prior agreements and understandings.
 
 ---
 
-## 12. Contact Us
+## 13. Contact Us
 
 If you have any questions about this End User License Agreement, please contact us at:
 

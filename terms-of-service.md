@@ -1,6 +1,6 @@
 # Terms of Service for ImmaShap
 
-**Last Updated: July 10, 2026**
+**Last Updated: 20 August 2026**
 **Effective Date: May 27, 2026**
 
 Please read these Terms of Service ("Terms") carefully before using the ImmaShap mobile application ("Application") developed by **Axiom Array** ("we", "us", "our"). By downloading, installing, or using the Application, you agree to be bound by these Terms. If you do not agree, do not use the Application.
@@ -60,7 +60,7 @@ ImmaShap relies on third-party infrastructure including Google Firebase, Firebas
 The Application is provided as a supplementary safety tool only. Users accept full responsibility for their own safety and acknowledge that ImmaShap should not be relied upon as the sole or primary means of obtaining assistance in an emergency.
 
 ### 4.4 Maximum Liability
-Where liability cannot be fully excluded by law, our total liability to you for any claim arising from your use of the Application shall not exceed the amount you paid for the Application in the twelve months preceding the claim. As ImmaShap is currently a free application, this amount is zero (R0.00).
+Where liability cannot be fully excluded by law, our total liability to you for any claim arising from your use of the Application shall not exceed the total amount you paid to Axiom Array for the Application (including any active paid subscription) in the twelve months preceding the claim. For users on the free tier who have not made any payment, this amount is zero (R0.00).
 
 ---
 
@@ -88,28 +88,50 @@ Axiom Array accepts no liability for any dispute arising between you and your em
 
 ---
 
-## 7. Account and Data
+## 7. Subscriptions and Payment
+
+### 7.1 Free Tier
+ImmaShap is free to use. The free tier includes a limited number of manually-triggered emergency alerts each calendar month (currently 3, plus a one-time additional alert), and displays advertisements. Automatic missed-check-in alerts and "I Am Safe Now" confirmations are never limited or restricted by tier, and remain fully available to all users regardless of subscription status.
+
+### 7.2 Paid Subscription
+ImmaShap offers an optional paid subscription that increases your monthly manual-alert allowance (currently to 30 per month) and removes advertisements. Current pricing is displayed within the Application and in the Google Play Store listing prior to purchase, and is billed in your local currency through Google Play. We reserve the right to change subscription pricing at any time; any price change will not affect a subscription period you have already paid for, and will only take effect from your next renewal, with reasonable notice where required by law.
+
+### 7.3 Billing and Auto-Renewal
+Subscriptions are billed and processed entirely through Google Play Billing on a recurring monthly basis, and automatically renew until cancelled. Axiom Array does not receive, process, or store your payment card or bank details — all payment information is handled directly by Google Play under Google's own terms and privacy policy.
+
+### 7.4 Cancellation
+You may cancel your subscription at any time via the "Manage Subscription" option within the Application, or directly through your Google Play account subscriptions page. Cancelling stops future billing; you retain access to paid features until the end of your current paid billing period, after which your account automatically reverts to the free tier.
+
+### 7.5 Refunds
+All subscription payments are processed and billed by Google Play, and any refund is granted solely at Google Play's own discretion under Google Play's own refund policies. Google Play currently offers its own short buyer-initiated refund window (currently 48 hours from purchase); refund requests should be made directly through Google Play. Axiom Array does not independently review, grant, or process refund requests for subscription charges, and has no ability to override a refund decision made — or declined — by Google Play. Subscription fees are non-refundable by Axiom Array, as they grant immediate ongoing access to paid features for the billing period purchased.
+
+### 7.6 Free-Tier Fair-Use Enforcement
+To help ensure fair use of the free tier and to prevent circumvention (such as repeatedly deleting and reinstalling the Application to obtain additional free alerts), the Application may associate free-tier usage limits with your device as well as your account. See our Privacy Policy for details on the device identifier used for this purpose.
+
+---
+
+## 8. Account and Data
 
 * ImmaShap uses Google Sign-In for authentication. Your Google account is governed by Google's Terms of Service.
 * You are responsible for maintaining the security of your Google account.
 * We reserve the right to suspend or terminate access to the Application if we reasonably believe these Terms have been violated.
-* On termination, your data may be retained for up to 30 days before deletion, after which it is permanently removed from our servers.
+* On termination, your data may be retained for up to 30 days before deletion, after which it is permanently removed from our servers, subject to the limited retention exception described in our Privacy Policy (Section 5) for free-tier fair-use enforcement and subscription verification.
 
 ---
 
-## 8. Intellectual Property
+## 9. Intellectual Property
 
 The Application, including its design, code, graphics, and content, is the intellectual property of Axiom Array. You are granted a limited, non-exclusive, non-transferable licence to use the Application for personal, non-commercial purposes only. All other rights are reserved.
 
 ---
 
-## 9. Advertising
+## 10. Advertising
 
-The Application may display advertisements served by Google AdMob. These advertisements are governed by Google's advertising policies. We are not responsible for the content of third-party advertisements.
+The Application may display advertisements served by Google AdMob. These advertisements are governed by Google's advertising policies. We are not responsible for the content of third-party advertisements. Advertisements are shown only to free-tier users; an active paid subscription removes advertisements for the duration of the subscription.
 
 ---
 
-## 10. Modifications to the Service
+## 11. Modifications to the Service
 
 We reserve the right to:
 
@@ -118,19 +140,19 @@ We reserve the right to:
 
 ---
 
-## 11. Governing Law
+## 12. Governing Law
 
 These Terms shall be governed by and construed in accordance with the laws of the **Republic of South Africa**. Any disputes arising from these Terms shall be subject to the exclusive jurisdiction of the South African courts.
 
 ---
 
-## 12. Severability
+## 13. Severability
 
 If any provision of these Terms is found to be unenforceable or invalid, that provision shall be limited or eliminated to the minimum extent necessary, and the remaining provisions shall remain in full force and effect.
 
 ---
 
-## 13. Contact Us
+## 14. Contact Us
 
 If you have any questions about these Terms of Service, please contact us at:
 

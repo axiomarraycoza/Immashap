@@ -2,7 +2,7 @@
 
 **Developed by Axiom Array**
 
-**Last Updated: 20 August 2026**
+**Last Updated: 4 September 2026**
 
 **Contact: ImmaShap@AxiomArray.co.za**
 
@@ -16,6 +16,51 @@
 4. Set your check-in frequency — how often you need to tap the ImmaShap button to confirm you are okay.
 5. If you miss your check-in, ImmaShap sends you reminder notifications. If you miss all reminders, your emergency contacts are automatically alerted.
 6. You can also send an immediate emergency alert by long-pressing the ImmaShap button, or let your contacts know you are safe by tapping "I Am Safe Now".
+
+---
+
+## Delete Your Account and Data
+
+**App: ImmaShap — Developed by Axiom Array**
+
+### How to delete your account
+
+**In the app:**
+
+1. Open ImmaShap and sign in.
+2. Tap the gear icon in the bottom right corner to open Settings.
+3. Scroll to the bottom and tap **Delete Account**.
+4. Confirm when prompted.
+
+Deletion happens immediately and cannot be undone.
+
+**If you cannot access the app:**
+
+Email **ImmaShap@AxiomArray.co.za** from the Google account you use with ImmaShap, with the subject "Delete my ImmaShap account". We will delete your account and data within 30 days.
+
+### What is deleted immediately
+
+- Your ImmaShap sign-in account
+- Your profile record — your name and email address
+- Your device notification token
+- Every alert you have ever sent — manual emergency alerts, automatic missed check-in alerts, and "I Am Safe Now" confirmations — including any location attached to a manual alert
+- All emergency contact connections in both directions, including pending and declined requests
+- All connection notices
+- All alert acknowledgement records
+- Your alert allowance record, including the email address stored on it
+- The link between your Google Play subscription and your ImmaShap account — your account identifier and email address are removed from our purchase record (see below)
+
+Your email address is also removed from the alert history of anyone who had you listed as an emergency contact.
+
+### What is kept, and for how long
+
+**Free-alert usage for your device.** To keep the free tier fair, ImmaShap keeps a small record against your device identifier (Android ID). It holds the number of free alerts used on the device, the date its 30-day period ends, and the email address last associated with it. This stops someone deleting and recreating an account in order to reset their free alert allowance. **It is deleted automatically once its 30-day period ends** — no later than 30 days after the last free alert sent from the device. It is not linked to your account once your account is gone.
+
+**Your subscription purchase record.** If you had a paid subscription, we keep the Google Play purchase token, with **your account identifier and email address permanently removed from it**. What is left is the token itself and the number of manual alerts you had already used in the billing period you are paying for. This is what lets your remaining subscription time be restored if you sign in again, and it stops the monthly alert allowance being reset by deleting and recreating an account. **It is deleted automatically 30 days after that billing period ends.**
+
+**Your Google Play subscription** is managed by Google, not by us. Deleting your ImmaShap account does **not** cancel a subscription. Cancel it separately in Google Play → Subscriptions. If you change your mind and sign in again with the same Google account, any subscription time still remaining is restored automatically — along with the count of alerts you had already used that month.
+
+**Support emails** you have sent us remain in our support mailbox.
 
 ---
 
@@ -158,7 +203,7 @@ A: Ask the person to send you a new contact request. Declined requests cannot be
 
 **Q: Is ImmaShap free to use?**
 
-A: Yes. The free tier includes 3 manually-triggered emergency alerts per month, plus one extra one-time alert, and displays ads. Automatic missed-check-in alerts and "I Am Safe Now" confirmations are always free and unlimited — the alert limit only applies to alerts you trigger yourself by long-pressing the ImmaShap button.
+A: Yes. The free tier includes 3 manually-triggered emergency alerts per month, plus one additional safety alert each month if you go over — so an alert is never blocked the first time you exceed the limit. The free tier also displays ads. Automatic missed-check-in alerts and "I Am Safe Now" confirmations are always free and unlimited — the alert limit only applies to alerts you trigger yourself by long-pressing the ImmaShap button.
 
 **Q: What do I get if I subscribe?**
 
@@ -190,11 +235,11 @@ A: No. To keep the free tier fair for everyone, your free-alert usage is also ti
 
 **Q: What data does ImmaShap store?**
 
-A: ImmaShap stores your name, email address, and a device notification token in our secure Firebase database. Check-in settings are stored locally on your device. See our full [Privacy Policy] for details.
+A: ImmaShap stores your name, email address, and a device notification token in our secure Firebase database. It also stores the alerts you send, a device identifier used to keep the free alert tier fair, and — if you subscribe — a Google Play purchase token linking the subscription to your account. Location is stored only when it is attached to a manual emergency alert you send. Your check-in settings are stored locally on your device. On the free tier, ads are served by Google AdMob, which uses an advertising identifier. See our full [Privacy Policy] for details.
 
 **Q: Can I delete my account and data?**
 
-A: Yes. Open the app → tap the gear icon → scroll down → tap **Delete Account**. This permanently deletes your account, all your data, and all your connections from our servers. This action cannot be undone. If you are unable to access the app, contact us at ImmaShap@AxiomArray.co.za and we will remove your data within 30 days.
+A: Yes. See [Delete Your Account and Data](#delete-your-account-and-data) above for the steps, exactly what is deleted, and what is briefly retained afterwards.
 
 **Q: Does ImmaShap track my location?**
 

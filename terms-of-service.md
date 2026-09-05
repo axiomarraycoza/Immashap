@@ -1,6 +1,6 @@
 # Terms of Service for ImmaShap
 
-**Last Updated: 20 August 2026**
+**Last Updated: 4 September 2026**
 **Effective Date: May 27, 2026**
 
 Please read these Terms of Service ("Terms") carefully before using the ImmaShap mobile application ("Application") developed by **Axiom Array** ("we", "us", "our"). By downloading, installing, or using the Application, you agree to be bound by these Terms. If you do not agree, do not use the Application.
@@ -9,7 +9,7 @@ Please read these Terms of Service ("Terms") carefully before using the ImmaShap
 
 ## 1. Acceptance of Terms
 
-By accessing or using ImmaShap, you confirm that you are at least 13 years of age, that you have read and understood these Terms, and that you agree to be legally bound by them. If you are using the Application on behalf of a minor, you accept these Terms on their behalf and take full responsibility for their use.
+By accessing or using ImmaShap, you confirm that you are at least 18 years of age, that you have read and understood these Terms, and that you agree to be legally bound by them. ImmaShap is intended for adult use and is not directed at children. If you are under 18, do not install or use the Application.
 
 ---
 
@@ -29,7 +29,7 @@ ImmaShap is a personal safety and wellbeing application that:
 
 * ImmaShap does **not** contact police, ambulance, fire services, or any other emergency response organisation.
 * ImmaShap does not continuously track or monitor your location. For manual emergency alerts only, and solely if you grant permission, ImmaShap captures a single one-time location snapshot at the moment the alert is sent, to help your emergency contact locate you. This never applies to automatic missed check-in alerts. See our Privacy Policy for full details.
-* ImmaShap is **not** a substitute for calling emergency services. In a life-threatening situation, always contact your local emergency services directly (e.g. 112 or 10111).
+* ImmaShap is **not** a substitute for calling emergency services. In a life-threatening situation, always contact your local emergency services directly (for example 10111 or 112 in South Africa; use the emergency number for your own country).
 
 ---
 
@@ -91,7 +91,7 @@ Axiom Array accepts no liability for any dispute arising between you and your em
 ## 7. Subscriptions and Payment
 
 ### 7.1 Free Tier
-ImmaShap is free to use. The free tier includes a limited number of manually-triggered emergency alerts each calendar month (currently 3, plus a one-time additional alert), and displays advertisements. Automatic missed-check-in alerts and "I Am Safe Now" confirmations are never limited or restricted by tier, and remain fully available to all users regardless of subscription status.
+ImmaShap is free to use. The free tier includes a limited number of manually-triggered emergency alerts each calendar month (currently 3, plus one additional alert per month if you exceed that limit), and displays advertisements. Automatic missed-check-in alerts and "I Am Safe Now" confirmations are never limited or restricted by tier, and remain fully available to all users regardless of subscription status.
 
 ### 7.2 Paid Subscription
 ImmaShap offers an optional paid subscription that increases your monthly manual-alert allowance (currently to 30 per month) and removes advertisements. Current pricing is displayed within the Application and in the Google Play Store listing prior to purchase, and is billed in your local currency through Google Play. We reserve the right to change subscription pricing at any time; any price change will not affect a subscription period you have already paid for, and will only take effect from your next renewal, with reasonable notice where required by law.
@@ -101,6 +101,8 @@ Subscriptions are billed and processed entirely through Google Play Billing on a
 
 ### 7.4 Cancellation
 You may cancel your subscription at any time via the "Manage Subscription" option within the Application, or directly through your Google Play account subscriptions page. Cancelling stops future billing; you retain access to paid features until the end of your current paid billing period, after which your account automatically reverts to the free tier.
+
+**Deleting your ImmaShap account does not cancel your subscription.** Your subscription is held against your Google Play account, not your ImmaShap account, so Google Play will continue billing you until you cancel it separately. If you delete your ImmaShap account and later sign in again with the same Google account, any subscription time still remaining is restored to you, together with the record of manual alerts already used in that billing period.
 
 ### 7.5 Refunds
 All subscription payments are processed and billed by Google Play, and any refund is granted solely at Google Play's own discretion under Google Play's own refund policies. Google Play currently offers its own short buyer-initiated refund window (currently 48 hours from purchase); refund requests should be made directly through Google Play. Axiom Array does not independently review, grant, or process refund requests for subscription charges, and has no ability to override a refund decision made — or declined — by Google Play. Subscription fees are non-refundable by Axiom Array, as they grant immediate ongoing access to paid features for the billing period purchased.
@@ -115,7 +117,7 @@ To help ensure fair use of the free tier and to prevent circumvention (such as r
 * ImmaShap uses Google Sign-In for authentication. Your Google account is governed by Google's Terms of Service.
 * You are responsible for maintaining the security of your Google account.
 * We reserve the right to suspend or terminate access to the Application if we reasonably believe these Terms have been violated.
-* On termination, your data may be retained for up to 30 days before deletion, after which it is permanently removed from our servers, subject to the limited retention exception described in our Privacy Policy (Section 5) for free-tier fair-use enforcement and subscription verification.
+* On termination by us, your data may be retained for up to 30 days before deletion, after which it is permanently removed from our servers. Deletion that you initiate yourself, using **Delete Account** in the Application, takes effect immediately. Both are subject to the limited retention exceptions described in our Privacy Policy (Section 5), which cover free-tier fair-use enforcement and the record of a paid subscription you may still be being billed for.
 
 ---
 

@@ -1,6 +1,6 @@
 # End User License Agreement (EULA) for ImmaShap
 
-**Last Updated: 20 August 2026**
+**Last Updated: 4 September 2026**
 **Effective Date: May 27, 2026**
 
 This End User License Agreement ("Agreement") is a legal agreement between you ("User") and **Axiom Array** ("Licensor") for the use of the **ImmaShap** mobile application ("Application"). By installing or using the Application, you agree to be bound by this Agreement. If you do not agree, do not install or use the Application.
@@ -10,6 +10,8 @@ This End User License Agreement ("Agreement") is a legal agreement between you (
 ## 1. Grant of Licence
 
 Axiom Array grants you a limited, non-exclusive, non-transferable, revocable licence to install and use the Application on Android devices that you own or control, solely for your personal, non-commercial use, subject to the terms of this Agreement.
+
+This licence is granted only to users who are at least 18 years of age. ImmaShap is intended for adult use and is not directed at children.
 
 ---
 
@@ -37,7 +39,7 @@ The Application is licensed, not sold. Axiom Array retains all rights, title, an
 
 The Application integrates with the following third-party services, each governed by their own terms and privacy policies:
 
-* **Google Firebase** (Authentication, Firestore, Cloud Messaging) — [Google Terms of Service](https://policies.google.com/terms)
+* **Google Firebase** (Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging, Performance Monitoring, and App Check via the Google Play Integrity API) — [Google Terms of Service](https://policies.google.com/terms)
 * **Google AdMob** (Advertising) — [Google Advertising Policies](https://support.google.com/admob/answer/2753860)
 * **Google Play** (Distribution) — [Google Play Terms of Service](https://play.google.com/intl/en_us/about/play-terms/)
 * **Google Play Billing** (Subscription Payments and Purchases) — governed by the same [Google Play Terms of Service](https://play.google.com/intl/en_us/about/play-terms/) referenced above. Axiom Array never receives, processes, or stores your payment card or bank details; all billing is handled directly by Google Play.
@@ -103,7 +105,7 @@ Updated versions of the Application may be subject to updated licence terms. Con
 This licence is effective until terminated. It will terminate automatically if you fail to comply with any term of this Agreement. Upon termination:
 
 * You must cease all use of the Application and delete all copies from your devices.
-* Axiom Array may delete your account data from its servers within 30 days of termination.
+* Axiom Array may delete your account data from its servers within 30 days of termination, subject to the limited retention exceptions described in the Privacy Policy (Section 5).
 * Sections 3, 6, 7, 8, and 11 of this Agreement shall survive termination.
 
 ---

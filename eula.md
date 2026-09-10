@@ -1,7 +1,7 @@
 # End User License Agreement (EULA) for ImmaShap
 
-**Last Updated: 4 September 2026**
-**Effective Date: May 27, 2026**
+**Last Updated: 10 September 2026**
+**Effective Date: 27 May 2026**
 
 This End User License Agreement ("Agreement") is a legal agreement between you ("User") and **Axiom Array** ("Licensor") for the use of the **ImmaShap** mobile application ("Application"). By installing or using the Application, you agree to be bound by this Agreement. If you do not agree, do not install or use the Application.
 
@@ -10,6 +10,8 @@ This End User License Agreement ("Agreement") is a legal agreement between you (
 ## 1. Grant of Licence
 
 Axiom Array grants you a limited, non-exclusive, non-transferable, revocable licence to install and use the Application on Android devices that you own or control, solely for your personal, non-commercial use, subject to the terms of this Agreement.
+
+The Application is currently distributed in **South Africa, Namibia, and Botswana**.
 
 This licence is granted only to users who are at least 18 years of age. ImmaShap is intended for adult use and is not directed at children.
 
@@ -112,7 +114,7 @@ This licence is effective until terminated. It will terminate automatically if y
 
 ## 11. Governing Law and Dispute Resolution
 
-This Agreement shall be governed by the laws of the **Republic of South Africa**. Any dispute arising out of or in connection with this Agreement shall be subject to the exclusive jurisdiction of the South African courts. If you have a complaint or dispute, please contact us first at **ImmaShap@AxiomArray.co.za** and we will attempt to resolve it informally before any legal proceedings are initiated.
+This Agreement shall be governed by the laws of the **Republic of South Africa**. Any dispute arising out of or in connection with this Agreement shall be subject to the exclusive jurisdiction of the South African courts. Nothing in this Agreement removes, limits, or replaces any right you have under the mandatory consumer protection or data protection laws of the country in which you reside, including Namibia and Botswana. If you have a complaint or dispute, please contact us first at **ImmaShap@AxiomArray.co.za** and we will attempt to resolve it informally before any legal proceedings are initiated.
 
 ---
 

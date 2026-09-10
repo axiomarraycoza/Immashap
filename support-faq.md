@@ -2,7 +2,7 @@
 
 **Developed by Axiom Array**
 
-**Last Updated: 4 September 2026**
+**Last Updated: 10 September 2026**
 
 **Contact: ImmaShap@AxiomArray.co.za**
 
@@ -16,6 +16,8 @@
 4. Set your check-in frequency — how often you need to tap the ImmaShap button to confirm you are okay.
 5. If you miss your check-in, ImmaShap sends you reminder notifications. If you miss all reminders, your emergency contacts are automatically alerted.
 6. You can also send an immediate emergency alert by long-pressing the ImmaShap button, or let your contacts know you are safe by tapping "I Am Safe Now".
+
+ImmaShap is currently available in **South Africa, Namibia, and Botswana**.
 
 ---
 
@@ -98,7 +100,7 @@ A: Yes. You can add multiple emergency contacts. All confirmed contacts will rec
 
 A: Work through the following steps:
 
-1. **Check notification permissions** — Go to your phone's Settings → Apps → ImmaShap → Notifications → make sure all notifications are turned on.
+1. **Check notification permissions** — ImmaShap shows a warning banner at the top of the screen if its notifications are switched off, so open the app first and look for it. To turn them back on, go to your phone's Settings → Apps → ImmaShap → Notifications and make sure all notifications are enabled.
 2. **Check battery optimisation** — This is the most common cause of missed notifications. See the section below on Battery Optimisation.
 3. **Check your internet connection** — Notifications require an active internet connection to be received.
 4. **Reinstall the app** — If nothing else works, uninstall and reinstall ImmaShap. This refreshes your device's notification token.
@@ -173,7 +175,7 @@ For example, with the default settings (3 reminders, 1 hour interval, 1 day freq
 - Reminder 3 fires 1 hour before your deadline
 - If you still have not checked in after your deadline passes **and** all 3 reminders have fired, your emergency contacts are automatically alerted
 
-**Important:** The emergency alert only fires once all reminders have been sent and the deadline has passed. Missing the deadline alone is not enough — all reminders must have fired first. This means the earliest an alert can fire is after the deadline plus enough time for all reminders to have been scheduled.
+**Important:** Reminders fire *before* your deadline, not after it. The emergency alert fires once your deadline has passed **and** all your reminders have already been sent — which, with the default settings above, they will have been. If you set the number of reminders and the interval between them so that they reach further back than your check-in period allows, the earliest reminders will not have had time to fire, and the alert will wait until they have. Keep reminders × interval shorter than your check-in frequency.
 
 You can adjust the number of reminders and the interval between them in Settings.
 
@@ -211,11 +213,11 @@ A: A paid subscription increases your manual alert allowance to 30 per month and
 
 **Q: How do I subscribe?**
 
-A: Tap the subscription option in the app's Settings. This opens Google Play's own purchase screen — ImmaShap never sees or stores your card or payment details.
+A: Tap the **$** button on the app's main screen. This opens Google Play's own purchase screen — ImmaShap never sees or stores your card or payment details.
 
 **Q: How do I cancel my subscription?**
 
-A: Tap "Manage Subscription" in the app, or go to Google Play → Subscriptions directly. Cancelling stops future billing; you keep your paid allowance until the end of the billing period you've already paid for, then your account automatically reverts to the free tier.
+A: Tap the **$** button on the app's main screen — once you are subscribed, it takes you straight to your subscription in Google Play. You can also go to Google Play → Subscriptions directly. Cancelling stops future billing; you keep your paid allowance until the end of the billing period you've already paid for, then your account automatically reverts to the free tier.
 
 **Q: If I don't subscribe (or I cancel), does the rest of the app still work?**
 
@@ -249,7 +251,11 @@ A: No, not continuously. ImmaShap does not track or monitor your location at any
 
 ### Important Disclaimer
 
-ImmaShap is a supplementary personal safety tool and is **not** a replacement for emergency services. In a life-threatening situation, always contact your local emergency services directly.
+ImmaShap is a supplementary personal safety tool and is **not** a replacement for emergency services. In a life-threatening situation, always contact your local emergency services directly:
+
+- **South Africa** — Police 10111, Ambulance 10177, or 112 from a mobile phone
+- **Namibia** — Police 10111 (112 is not reliably supported in Namibia)
+- **Botswana** — Police 999, Ambulance 997, Fire 998, or 112 from a mobile phone
 
 ImmaShap relies on third-party infrastructure (Google Firebase, Firebase Cloud Messaging) and cannot guarantee alert delivery in all circumstances. See our [Terms of Service] for full details.
 

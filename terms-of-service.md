@@ -1,7 +1,7 @@
 # Terms of Service for ImmaShap
 
-**Last Updated: 4 September 2026**
-**Effective Date: May 27, 2026**
+**Last Updated: 10 September 2026**
+**Effective Date: 27 May 2026**
 
 Please read these Terms of Service ("Terms") carefully before using the ImmaShap mobile application ("Application") developed by **Axiom Array** ("we", "us", "our"). By downloading, installing, or using the Application, you agree to be bound by these Terms. If you do not agree, do not use the Application.
 
@@ -21,6 +21,8 @@ ImmaShap is a personal safety and wellbeing application that:
 * Sends push notification alerts to designated emergency contacts if a user fails to check in within a configured timeframe.
 * Allows users to manually trigger an emergency alert or an "I am safe" notification to their contacts.
 
+The Application is currently distributed in **South Africa, Namibia, and Botswana**.
+
 ---
 
 ## 3. No Emergency Services
@@ -29,7 +31,10 @@ ImmaShap is a personal safety and wellbeing application that:
 
 * ImmaShap does **not** contact police, ambulance, fire services, or any other emergency response organisation.
 * ImmaShap does not continuously track or monitor your location. For manual emergency alerts only, and solely if you grant permission, ImmaShap captures a single one-time location snapshot at the moment the alert is sent, to help your emergency contact locate you. This never applies to automatic missed check-in alerts. See our Privacy Policy for full details.
-* ImmaShap is **not** a substitute for calling emergency services. In a life-threatening situation, always contact your local emergency services directly (for example 10111 or 112 in South Africa; use the emergency number for your own country).
+* ImmaShap is **not** a substitute for calling emergency services. In a life-threatening situation, always contact your local emergency services directly:
+  * **South Africa** — Police 10111, Ambulance 10177, or 112 from a mobile phone.
+  * **Namibia** — Police 10111. Note that 112 is not reliably supported in Namibia.
+  * **Botswana** — Police 999, Ambulance 997, Fire 998, or 112 from a mobile phone.
 
 ---
 
@@ -100,7 +105,7 @@ ImmaShap offers an optional paid subscription that increases your monthly manual
 Subscriptions are billed and processed entirely through Google Play Billing on a recurring monthly basis, and automatically renew until cancelled. Axiom Array does not receive, process, or store your payment card or bank details — all payment information is handled directly by Google Play under Google's own terms and privacy policy.
 
 ### 7.4 Cancellation
-You may cancel your subscription at any time via the "Manage Subscription" option within the Application, or directly through your Google Play account subscriptions page. Cancelling stops future billing; you retain access to paid features until the end of your current paid billing period, after which your account automatically reverts to the free tier.
+You may cancel your subscription at any time by tapping the **$** button on the Application's main screen, which opens your subscription in Google Play, or by going directly to your Google Play account subscriptions page. Cancelling stops future billing; you retain access to paid features until the end of your current paid billing period, after which your account automatically reverts to the free tier.
 
 **Deleting your ImmaShap account does not cancel your subscription.** Your subscription is held against your Google Play account, not your ImmaShap account, so Google Play will continue billing you until you cancel it separately. If you delete your ImmaShap account and later sign in again with the same Google account, any subscription time still remaining is restored to you, together with the record of manual alerts already used in that billing period.
 
@@ -145,6 +150,8 @@ We reserve the right to:
 ## 12. Governing Law
 
 These Terms shall be governed by and construed in accordance with the laws of the **Republic of South Africa**. Any disputes arising from these Terms shall be subject to the exclusive jurisdiction of the South African courts.
+
+Nothing in these Terms removes, limits, or replaces any right you have under the mandatory consumer protection or data protection laws of the country in which you reside. If you are a consumer resident in Namibia or Botswana, you retain any rights and remedies granted to you by the laws of that country that cannot be excluded by agreement.
 
 ---
 

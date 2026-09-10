@@ -1,6 +1,7 @@
 # Privacy Policy for ImmaShap
 
-**Last Updated: 4 September 2026**
+**Last Updated: 10 September 2026**
+**Effective Date: 27 May 2026**
 
 This privacy policy governs your use of the software application **ImmaShap** ("Application"), developed by **Axiom Array**. ImmaShap is a wellbeing and safety utility designed to act as a silent safety net by sending automated alerts if a user misses a scheduled check-in.
 
@@ -43,7 +44,7 @@ We take the security of your information seriously:
 * **In-Transit:** All data transmitted between the Application and Firebase is protected using **HTTPS/TLS encryption** to prevent unauthorised interception.
 * **At Rest:** Your data is stored in Google Firestore, which applies Google's infrastructure-level encryption at rest.
 * **On-Device:** Data stored locally is protected by the Android operating system's security architecture.
-* **Access Control:** Firestore security rules ensure that users can only access their own data and connection records.
+* **Access Control:** Firestore security rules restrict access to your data. Your alerts, emergency contact connections, alert allowance, and device notification token are readable only by you and, where relevant, by the emergency contacts an alert was actually sent to. Your name and email address can be read by another signed-in ImmaShap user only where the Application needs to display them to that user — for example, showing your name on an alert they have received from you. The user list itself cannot be searched, queried, listed, or downloaded by any user.
 
 ---
 
@@ -71,12 +72,13 @@ ImmaShap requires a Google account to use the Application. Your account is manag
 
 ## 6. Background Processing
 
-ImmaShap runs a foreground service in the background to continuously monitor your check-in schedule. This service:
+ImmaShap runs a foreground service in the background to monitor your check-in schedule. This service:
 
-* Runs persistently to ensure emergency alerts are not missed.
+* Runs whenever you are signed in and check-in monitoring is active, and stops when you sign out or delete your account.
+* Wakes at short intervals (approximately every five minutes) to compare the current time against your check-in deadline, so that reminders and missed-check-in alerts are not missed. It performs no processing between those checks.
 * Does not collect microphone input, camera access, or any other sensor data.
 * Does not access or collect location data itself — location is only ever captured directly by the app at the moment you manually trigger an emergency alert, as described in Section 1, and never by this background service.
-* Uses Android's alarm system to trigger check-in reminders at scheduled times.
+* Uses Android's alarm system to schedule these checks. Where Android does not permit precisely-timed alarms, the Application falls back to approximate timing rather than stopping, which may introduce a few minutes of delay.
 
 A persistent notification is displayed while the service is running, as required by Android.
 
@@ -88,9 +90,17 @@ ImmaShap is not designed for children and is not directed at children. The Appli
 
 ---
 
-## 8. Privacy Rights and POPIA Compliance
+## 8. Privacy Rights and Data Protection Compliance
 
-In accordance with the **Protection of Personal Information Act (POPIA)** and similar applicable privacy laws, we ensure that:
+ImmaShap is distributed in **South Africa, Namibia, and Botswana**. Axiom Array, based in South Africa, is the responsible party (data controller) for the personal information described in this policy.
+
+We apply the same standard of protection to every user, regardless of which of these countries they are in:
+
+* **South Africa** — we process personal information in accordance with the **Protection of Personal Information Act, 2013 (POPIA)**. You may lodge a complaint with the Information Regulator of South Africa.
+* **Botswana** — Botswana's **Data Protection Act** applies to services offered to individuals in Botswana. You may lodge a complaint with Botswana's Information and Data Protection Commission.
+* **Namibia** — Namibia does not currently have a comprehensive data protection statute in force; the right to privacy is protected under **Article 13 of the Namibian Constitution**. We voluntarily apply the same POPIA-standard protections described in this policy to Namibian users, and will comply with Namibia's data protection legislation once it comes into force.
+
+In all three countries, we ensure that:
 
 * We only process personal information that is necessary to provide the safety service you have requested (data minimisation).
 * Users are responsible for obtaining consent from their emergency contacts before entering their details into the Application.

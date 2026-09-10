@@ -72,15 +72,15 @@ ImmaShap requires a Google account to use the Application. Your account is manag
 
 ## 6. Background Processing
 
-ImmaShap runs a foreground service in the background to monitor your check-in schedule. This service:
+ImmaShap monitors your check-in schedule in the background. It does not run continuously. Instead, it asks Android to wake it at short intervals (approximately every five minutes) using the device's built-in alarm system. Each time it wakes, it does one thing — compares the current time against your check-in deadline — and then stops again. This background monitoring:
 
-* Runs whenever you are signed in and check-in monitoring is active, and stops when you sign out or delete your account.
-* Wakes at short intervals (approximately every five minutes) to compare the current time against your check-in deadline, so that reminders and missed-check-in alerts are not missed. It performs no processing between those checks.
+* Runs only while you are signed in and check-in monitoring is active, and stops when you sign out or delete your account.
+* Performs no processing at all between those short checks.
 * Does not collect microphone input, camera access, or any other sensor data.
-* Does not access or collect location data itself — location is only ever captured directly by the app at the moment you manually trigger an emergency alert, as described in Section 1, and never by this background service.
-* Uses Android's alarm system to schedule these checks. Where Android does not permit precisely-timed alarms, the Application falls back to approximate timing rather than stopping, which may introduce a few minutes of delay.
+* Does not access or collect location data — location is only ever captured directly by the app at the moment you manually trigger an emergency alert, as described in Section 1, and never by this background monitoring.
+* Uses Android's alarm system to schedule these checks. Where Android does not permit precisely-timed alarms, the Application falls back to approximate timing rather than stopping, which may introduce a delay of several minutes.
 
-A persistent notification is displayed while the service is running, as required by Android.
+While monitoring is active, ImmaShap displays an ongoing notification showing that it is running and when your next check-in is due. You can hide this notification through your device's notification settings for ImmaShap, though we recommend leaving it visible so you can confirm at a glance that monitoring is active.
 
 ---
 

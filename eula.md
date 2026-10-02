@@ -1,6 +1,6 @@
 # End User License Agreement (EULA) for ImmaShap
 
-**Last Updated: 10 September 2026**
+**Last Updated: 2 October 2026**
 **Effective Date: 27 May 2026**
 
 This End User License Agreement ("Agreement") is a legal agreement between you ("User") and **Axiom Array** ("Licensor") for the use of the **ImmaShap** mobile application ("Application"). By installing or using the Application, you agree to be bound by this Agreement. If you do not agree, do not install or use the Application.
@@ -63,6 +63,7 @@ One or more notification sounds used in the Application are sourced from [notifi
 * Warranties of merchantability or fitness for a particular purpose.
 * Warranties that the Application will be uninterrupted, error-free, or free of viruses or other harmful components.
 * Warranties that alerts will be delivered successfully or within any specific timeframe.
+* Warranties that the emergency numbers listed in the Application are accurate, complete, current, or reachable from your device, network, or SIM card.
 * Warranties that the Application will function correctly on any specific device or Android version.
 
 **You use the Application entirely at your own risk.**
@@ -74,7 +75,7 @@ One or more notification sounds used in the Application are sourced from [notifi
 To the maximum extent permitted by applicable law:
 
 * Axiom Array shall not be liable for any direct, indirect, incidental, special, consequential, or punitive damages arising from your use of or inability to use the Application.
-* This includes, without limitation, any failure to deliver an emergency alert, any personal injury or death arising from reliance on the Application, or any loss of data.
+* This includes, without limitation, any failure to deliver an emergency alert, any inaccuracy in or unavailability of a listed emergency number, any personal injury or death arising from reliance on the Application, or any loss of data.
 * Axiom Array's total liability for any claim under this Agreement shall not exceed the total amount paid by you to Axiom Array (including any active paid subscription) in the twelve months preceding the claim. For users on the free tier who have not made any payment, this amount is zero (R0.00).
 
 ---

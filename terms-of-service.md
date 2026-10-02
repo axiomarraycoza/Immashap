@@ -1,6 +1,6 @@
 # Terms of Service for ImmaShap
 
-**Last Updated: 10 September 2026**
+**Last Updated: 2 October 2026**
 **Effective Date: 27 May 2026**
 
 Please read these Terms of Service ("Terms") carefully before using the ImmaShap mobile application ("Application") developed by **Axiom Array** ("we", "us", "our"). By downloading, installing, or using the Application, you agree to be bound by these Terms. If you do not agree, do not use the Application.
@@ -20,6 +20,7 @@ ImmaShap is a personal safety and wellbeing application that:
 * Allows users to set scheduled check-in reminders.
 * Sends push notification alerts to designated emergency contacts if a user fails to check in within a configured timeframe.
 * Allows users to manually trigger an emergency alert or an "I am safe" notification to their contacts.
+* Provides an Emergency Numbers page listing emergency service and support line numbers for South Africa, Namibia, and Botswana, with an option to share the user's current location through another app of their choice.
 
 The Application is currently distributed in **South Africa, Namibia, and Botswana**.
 
@@ -30,11 +31,14 @@ The Application is currently distributed in **South Africa, Namibia, and Botswan
 **ImmaShap is not an emergency services application.**
 
 * ImmaShap does **not** contact police, ambulance, fire services, or any other emergency response organisation.
-* ImmaShap does not continuously track or monitor your location. For manual emergency alerts only, and solely if you grant permission, ImmaShap captures a single one-time location snapshot at the moment the alert is sent, to help your emergency contact locate you. This never applies to automatic missed check-in alerts. See our Privacy Policy for full details.
 * ImmaShap is **not** a substitute for calling emergency services. In a life-threatening situation, always contact your local emergency services directly:
   * **South Africa** — Police 10111, Ambulance 10177, or 112 from a mobile phone.
-  * **Namibia** — Police 10111. Note that 112 is not reliably supported in Namibia.
-  * **Botswana** — Police 999, Ambulance 997, Fire 998, or 112 from a mobile phone.
+  * **Namibia** — Police 10111, or 112 from a mobile phone.
+  * **Botswana** — Police 999, Ambulance 997, Fire 998, or 112 from a mobile phone (112 may not work on all networks).
+* A fuller list for each country is available in the Application under the gear icon → **Emergency Numbers** (at the bottom of Settings).
+* ImmaShap does **not** place phone calls. Tapping a number on the Emergency Numbers page opens your phone's dialler with that number filled in; you place the call yourself. Devices without calling capability (such as Wi-Fi-only tablets) cannot make these calls.
+* The Emergency Numbers page is provided for convenience only. Numbers are compiled from public sources and may change without notice, and some services may not be available in every area or at all hours. Private ambulance and rescue services listed may charge for their services. Short codes and toll-free numbers may not connect from a SIM card registered in a different country; if a number fails, try 112.
+* ImmaShap does not continuously track or monitor your location. Location is used only when you choose to use one of two features, and solely if you grant permission: for manual emergency alerts, a single one-time location snapshot is captured at the moment the alert is sent, to help your emergency contact locate you (this never applies to automatic missed check-in alerts); and when you tap **Share My Location**, your current location is obtained once and passed to the app you choose to share it with, without being stored by ImmaShap. See our Privacy Policy for full details.
 
 ---
 
@@ -50,12 +54,14 @@ ImmaShap relies on third-party infrastructure including Google Firebase, Firebas
 * Alerts will be received if the recipient's device is offline, has notifications disabled, or has insufficient battery.
 * The Application will function correctly on all Android devices or Android versions.
 * The Application will continue to run in the background on all devices, particularly those with aggressive battery optimisation (e.g. Huawei, Xiaomi, Samsung with battery saver enabled).
-* Location data, where captured for a manual alert, will be accurate, available, or received within any specific timeframe. GPS signal strength, device settings, and permissions are outside our control.
+* Location data, where captured for a manual alert or obtained for Share My Location, will be accurate, available, or received within any specific timeframe. GPS signal strength, device settings, and permissions are outside our control.
+* The numbers listed on the Emergency Numbers page will be accurate, complete, current, or reachable from your device, network, or SIM card at any given time.
 
 ### 4.2 No Liability for Failed Alerts
 **To the maximum extent permitted by applicable law, Axiom Array shall not be liable for:**
 
 * Any failure of the Application to send, deliver, or receive an alert for any reason.
+* Any inaccuracy in, or unavailability of, a number listed on the Emergency Numbers page, or any charge made by a private service listed there.
 * Any injury, death, loss, damage, or harm of any kind arising from a failure of the Application to function as intended.
 * Any reliance placed on the Application as a sole safety measure.
 * Any interruption, suspension, or termination of the service.

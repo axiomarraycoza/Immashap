@@ -2,7 +2,7 @@
 
 **Developed by Axiom Array**
 
-**Last Updated: 10 September 2026**
+**Last Updated: 2 October 2026**
 
 **Contact: ImmaShap@AxiomArray.co.za**
 
@@ -16,6 +16,7 @@
 4. Set your check-in frequency — how often you need to tap the ImmaShap button to confirm you are okay.
 5. If you miss your check-in, ImmaShap sends you reminder notifications. If you miss all reminders, your emergency contacts are automatically alerted.
 6. You can also send an immediate emergency alert by long-pressing the ImmaShap button, or let your contacts know you are safe by tapping "I Am Safe Now".
+7. For emergency service numbers, tap the gear icon and scroll to the bottom of Settings → **Emergency Numbers**.
 
 ImmaShap is currently available in **South Africa, Namibia, and Botswana**.
 
@@ -233,11 +234,35 @@ A: No. To keep the free tier fair for everyone, your free-alert usage is also ti
 
 ---
 
+### Emergency Numbers
+
+**Q: Where do I find emergency numbers in the app?**
+
+A: Tap the gear icon to open Settings, scroll to the bottom, and tap **Emergency Numbers**. It lists public emergency services, private ambulance services, and support and crisis lines for South Africa, Namibia, and Botswana. Use the **ZA / NA / BW** tabs at the top to switch country. The list is built into the app, so it works without an internet connection.
+
+**Q: Which country's numbers are shown first?**
+
+A: The page opens on the country of the mobile network your phone is currently connected to — so if you travel from South Africa to Botswana, it opens on Botswana. If that can't be determined (for example, on a Wi-Fi-only tablet), it uses your SIM card's country, then your phone's region setting, and otherwise South Africa. Switching tabs only applies while the page is open; it always re-checks your country the next time you open it.
+
+**Q: Does tapping a number call it straight away?**
+
+A: No. Tapping a number opens your phone's dialler with the number filled in — you still press call yourself. ImmaShap never places calls. On a device that can't make phone calls, such as a Wi-Fi-only tablet, you'll see a message instead.
+
+**Q: A number didn't connect. What should I do?**
+
+A: Short codes and toll-free numbers usually only work from a SIM card registered in that country, so they may not connect if you are roaming on a foreign SIM. Try **112** instead. Private ambulance and rescue services listed may charge for their services. Numbers can change over time — if you find one that's wrong, please let us know at the email address below.
+
+**Q: What does "Share My Location" do?**
+
+A: It gets your current location once and opens your phone's share menu with a Google Maps link, so you can send it to anyone through the app of your choice — for example, a messaging app. ImmaShap does not store this location or send it to us. You'll need location permission and location services switched on.
+
+---
+
 ### Privacy and Data
 
 **Q: What data does ImmaShap store?**
 
-A: ImmaShap stores your name, email address, and a device notification token in our secure Firebase database. It also stores the alerts you send, a device identifier used to keep the free alert tier fair, and — if you subscribe — a Google Play purchase token linking the subscription to your account. Location is stored only when it is attached to a manual emergency alert you send. Your check-in settings are stored locally on your device. On the free tier, ads are served by Google AdMob, which uses an advertising identifier. See our full [Privacy Policy] for details.
+A: ImmaShap stores your name, email address, and a device notification token in our secure Firebase database. It also stores the alerts you send, a device identifier used to keep the free alert tier fair, and — if you subscribe — a Google Play purchase token linking the subscription to your account. Location is stored only when it is attached to a manual emergency alert you send — a location you send with Share My Location is never stored by ImmaShap. Your check-in settings are stored locally on your device. On the free tier, ads are served by Google AdMob, which uses an advertising identifier. See our full [Privacy Policy](https://axiomarraycoza.github.io/ImmaShap/privacy) for details.
 
 **Q: Can I delete my account and data?**
 
@@ -245,7 +270,9 @@ A: Yes. See [Delete Your Account and Data](#delete-your-account-and-data) above 
 
 **Q: Does ImmaShap track my location?**
 
-A: No, not continuously. ImmaShap does not track or monitor your location at any time. The only exception is manual emergency alerts (long-press): if you've granted location permission, a single one-time GPS snapshot is captured at the moment you send that specific alert, so your emergency contact can find you. This never happens for automatic missed check-in alerts, and denying location permission (or having GPS off) never blocks or delays an emergency alert from being sent.
+A: No. ImmaShap does not track or monitor your location. It only uses your location in two situations you start yourself, and only if you've granted location permission:
+- **Manual emergency alerts (long-press):** a single one-time GPS snapshot is captured at the moment you send that specific alert, so your emergency contact can find you. This never happens for automatic missed check-in alerts, and denying location permission (or having GPS off) never blocks or delays an emergency alert from being sent.
+- **Share My Location** (on the Emergency Numbers page): your location is obtained once and handed to the app you choose to share it with. ImmaShap doesn't store it.
 
 ---
 
@@ -254,10 +281,12 @@ A: No, not continuously. ImmaShap does not track or monitor your location at any
 ImmaShap is a supplementary personal safety tool and is **not** a replacement for emergency services. In a life-threatening situation, always contact your local emergency services directly:
 
 - **South Africa** — Police 10111, Ambulance 10177, or 112 from a mobile phone
-- **Namibia** — Police 10111 (112 is not reliably supported in Namibia)
-- **Botswana** — Police 999, Ambulance 997, Fire 998, or 112 from a mobile phone
+- **Namibia** — Police 10111, or 112 from a mobile phone
+- **Botswana** — Police 999, Ambulance 997, Fire 998, or 112 from a mobile phone (112 may not work on all networks)
 
-ImmaShap relies on third-party infrastructure (Google Firebase, Firebase Cloud Messaging) and cannot guarantee alert delivery in all circumstances. See our [Terms of Service] for full details.
+A fuller list for each country is in the app under Settings → **Emergency Numbers**. The list is provided for convenience and numbers can change; ImmaShap cannot guarantee that every number is current or reachable from your network.
+
+ImmaShap relies on third-party infrastructure (Google Firebase, Firebase Cloud Messaging) and cannot guarantee alert delivery in all circumstances. See our [Terms of Service](https://axiomarraycoza.github.io/ImmaShap/terms-of-service) for full details.
 
 ---
 
